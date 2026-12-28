@@ -4,8 +4,8 @@
   "description": "Unopinionated, no-frills CLI argument parser",
   "main": "index.js",
   "types": "index.d.ts",
-  "repository": "vercel/arg",
-  "author": "Josh Junon <junon@wavetilt.com>",
+  "repository": "drylikov/arg",
+  "author": "Denis Rylikov <denis.rylikov@protonmail.com>",
   "license": "MIT",
   "files": [
     "index.js",
