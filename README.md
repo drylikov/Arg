@@ -1,5 +1,11 @@
 # Arg
 
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![types: TypeScript](https://img.shields.io/badge/types-TypeScript-3178C6?logo=typescript&logoColor=white)](index.d.ts)
+[![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
+
+
 `arg` is an unopinionated, no-frills CLI argument parser.
 
 ## Installation
@@ -310,4 +316,9 @@ Do the assertion yourself, such as:
 const args = arg({ '--name': String });
 
 if (!args['--name']) throw new Error('missing required argument: --name');
-``
+``'
+
+
+## License
+
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
